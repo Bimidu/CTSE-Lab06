@@ -1,0 +1,10 @@
+============================================================
+  CTSE Lab06 – Docker Container Status
+  Date: Thu Mar 12 10:13:12 +0530 2026
+============================================================
+NAME                IMAGE                          COMMAND                  SERVICE             CREATED          STATUS                    PORTS
+api-gateway         ctse-lab06-api-gateway         "java -jar app.jar"      api-gateway         4 minutes ago    Up 4 minutes              0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+billing-service     ctse-lab06-billing-service     "java -jar app.jar"      billing-service     6 minutes ago    Up 6 minutes              0.0.0.0:8083->8083/tcp, [::]:8083->8083/tcp
+inventory-service   ctse-lab06-inventory-service   "java -jar app.jar"      inventory-service   6 minutes ago    Up 6 minutes              0.0.0.0:8082->8082/tcp, [::]:8082->8082/tcp
+kafka               confluentinc/cp-kafka:7.6.0    "/etc/confluent/dock…"   kafka               11 minutes ago   Up 11 minutes (healthy)   0.0.0.0:9092-9093->9092-9093/tcp, [::]:9092-9093->9092-9093/tcp
+order-service       ctse-lab06-order-service       "java -jar app.jar"      order-service       6 minutes ago    Up 6 minutes              0.0.0.0:8081->8081/tcp, [::]:8081->8081/tcp

@@ -1,0 +1,50 @@
+============================================================
+  CTSE Lab06 – Postman-style API Test (via API Gateway)
+  Endpoint: POST http://localhost:8080/orders
+  Date: Thu Mar 12 10:13:33 +0530 2026
+============================================================
+
+>>> REQUEST:  POST http://localhost:8080/orders
+>>> BODY:     {"orderId":"ORD-2001","item":"Laptop","quantity":1}
+>>> RESPONSE:
+{
+    "item": "Laptop",
+    "quantity": 1,
+    "orderId": "ORD-2001",
+    "message": "Order Created & Event Published to Kafka",
+    "status": "success"
+}
+------------------------------------------------------------
+>>> REQUEST:  POST http://localhost:8080/orders
+>>> BODY:     {"orderId":"ORD-2002","item":"Phone","quantity":2}
+>>> RESPONSE:
+{
+    "item": "Phone",
+    "quantity": 2,
+    "orderId": "ORD-2002",
+    "message": "Order Created & Event Published to Kafka",
+    "status": "success"
+}
+------------------------------------------------------------
+>>> REQUEST:  POST http://localhost:8080/orders
+>>> BODY:     {"orderId":"ORD-2003","item":"Tablet","quantity":3}
+>>> RESPONSE:
+{
+    "item": "Tablet",
+    "quantity": 3,
+    "orderId": "ORD-2003",
+    "message": "Order Created & Event Published to Kafka",
+    "status": "success"
+}
+------------------------------------------------------------
+>>> REQUEST:  POST http://localhost:8080/orders
+>>> BODY:     {"orderId":"ORD-2004","item":"Monitor","quantity":1}
+>>> RESPONSE:
+{
+    "item": "Monitor",
+    "quantity": 1,
+    "orderId": "ORD-2004",
+    "message": "Order Created & Event Published to Kafka",
+    "status": "success"
+}
+------------------------------------------------------------
